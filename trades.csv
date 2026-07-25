@@ -1,0 +1,20 @@
+trader,market,entry_probability,position_size,resolved_correct
+alice,Will X happen by Q1,0.35,500,TRUE
+alice,Will Y pass the vote,0.55,800,TRUE
+alice,Will Z ship on time,0.40,300,FALSE
+alice,Rate decision in March,0.60,600,TRUE
+alice,Election outcome A,0.45,900,TRUE
+bob,Will X happen by Q1,0.62,1200,FALSE
+bob,Election outcome A,0.50,4000,TRUE
+carol,Will Y pass the vote,0.30,200,TRUE
+carol,Will Z ship on time,0.65,150,TRUE
+carol,Rate decision in March,0.48,220,FALSE
+carol,Election outcome A,0.52,300,TRUE
+carol,Sports championship winner,0.38,400,TRUE
+dave,Election outcome A,0.20,5000,TRUE
+erin,Will X happen by Q1,0.33,250,TRUE
+erin,Will Y pass the vote,0.58,400,TRUE
+erin,Will Z ship on time,0.44,350,TRUE
+erin,Rate decision in March,0.55,300,TRUE
+erin,Election outcome A,0.47,500,FALSE
+erin,Sports championship winner,0.36,450,TRUE
